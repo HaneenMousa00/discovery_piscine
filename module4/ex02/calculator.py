@@ -7,5 +7,5 @@ print(num1, "-", num2, "=", num1 - num2)
 if num2 == 0:
 	print("Cannot divide by zero")
 else:
-	print(num1, "/", num2, "=", int(num1 / num2))
+	print(num1, "/", num2, "=", num1 / num2)
 print(num1, "*", num2, "=", num1 * num2)
