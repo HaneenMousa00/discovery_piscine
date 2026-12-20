@@ -5,6 +5,6 @@ new_list = []
 for num in original_list:
 	if (num > 5):
 		new_list.append(num + 2)
-unique_set = set(new_list)
+set = set(new_list)
 print(original_list)
-print(unique_set)
+print(set)
