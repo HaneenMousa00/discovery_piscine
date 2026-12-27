@@ -7,7 +7,7 @@ def shrink(text):
 
 
 def enlarge(text):
-    while len(text) < 8:
+    while (len(text) < 8):
         text += "Z"
     print(text)
 

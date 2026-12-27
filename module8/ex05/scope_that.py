@@ -1,9 +1,7 @@
 #!/usr/bin/env python3
 
-
 def add_one(number):
     number += 1
-
 
 x = 5
 print(x)
