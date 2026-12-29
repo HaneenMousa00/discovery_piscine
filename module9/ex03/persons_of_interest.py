@@ -1,14 +1,16 @@
 #!/usr/bin/env python3
 
+def famous_births(scientists):
+    def get_birth_year(scientists):
+        year_as_text = scientists["date_of_birth"]
+        year_in_int = int(year_as_text)
+        return (year_in_int)
 
-def famous_births(persons):
-    def get_birth_year(person):
-        return int(person["date_of_birth"])
-
-    sorted_persons = sorted(persons.values(), key=get_birth_year)
-    for person in sorted_persons:
-        name = person["name"]
-        year = person["date_of_birth"]
+    all_scientists = scientists.values()
+    sorted_scientists = sorted(all_scientists, key=get_birth_year)
+    for scientist in sorted_scientists:
+        name = scientist["name"]
+        year = scientist["date_of_birth"]
         print(f"{name} is a great scientist born in {year}.")
 
 

@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 
-
 def array_of_names(persons):
-    full_names = []
-    for first, last in persons.items():
-        full_name = first.capitalize() + " " + last.capitalize()
-        full_names.append(full_name)
-    return full_names
-
+    result = []
+    for first in persons:
+        last = persons[first]
+        first = first.capitalize()
+        last = last.capitalize()
+        result.append(first + " " + last)
+    return (result)
 
 persons = {
     "jean": "valjean",

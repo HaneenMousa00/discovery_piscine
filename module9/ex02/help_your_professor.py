@@ -1,8 +1,11 @@
 #!/usr/bin/env python3
 
-
 def average(students):
-    return sum(students.values()) / len(students)
+    scores = students.values()
+    total = sum(scores)
+    count = len(scores)
+    result = total / count
+    return (result)
 
 
 class_3B = {

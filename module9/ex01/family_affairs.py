@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
 
-
 def find_the_redheads(family):
     def is_red(name):
-        return family[name] == "red"
+        if (family[name] == "red"):
+            return (True)
+        return (False)
 
-    redheads = filter(is_red, family.keys())
-    return list(redheads)
+    result = filter(is_red, family.keys())
+    return (list(result))
 
 
 dupont_family = {
